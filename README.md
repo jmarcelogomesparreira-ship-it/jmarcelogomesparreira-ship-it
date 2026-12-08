@@ -1,4 +1,4 @@
-<img width="1983" height="793" alt="Marcelo J. G. Parreira — dados, processos e tecnologia na indústria" src="https://github.com/user-attachments/assets/cb0e6326-a622-43c0-8394-9fcd52c5aae6" />
+<img width="100%" alt="Marcelo J. G. Parreira — dados, processos e indústria" src="banner.jpg" />
 
 # Marcelo J. G. Parreira
 
