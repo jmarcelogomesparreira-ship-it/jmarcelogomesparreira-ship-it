@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import json
 import os
+import time
 import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -32,10 +33,21 @@ def pegar_json(url: str, headers: dict | None = None):
         return json.loads(r.read().decode("utf-8"))
 
 
-def serie_bc(codigo: int, ultimos: int) -> list[tuple[str, float]]:
-    url = f"https://api.bcb.gov.br/dados/serie/bcdata.sgs.{codigo}/dados/ultimos/{ultimos}?formato=json"
-    dados = pegar_json(url)
-    return [(d["data"], float(d["valor"])) for d in dados]
+def serie_bc(codigo: int, dias: int) -> list[tuple[str, float]]:
+    """Série do SGS por período (o BC não aceita mais bem o formato 'ultimos/N')."""
+    fim = datetime.now(BRT)
+    ini = fim - timedelta(days=dias)
+    url = (f"https://api.bcb.gov.br/dados/serie/bcdata.sgs.{codigo}/dados?formato=json"
+           f"&dataInicial={ini:%d/%m/%Y}&dataFinal={fim:%d/%m/%Y}")
+    ultimo_erro = None
+    for _ in range(3):
+        try:
+            dados = pegar_json(url, {"Accept": "application/json"})
+            return [(d["data"], float(d["valor"])) for d in dados if d.get("valor") not in (None, "")]
+        except Exception as e:  # o BC às vezes oscila
+            ultimo_erro = e
+            time.sleep(5)
+    raise RuntimeError(f"falhou: {url} -> {ultimo_erro}")
 
 
 def repos_publicos() -> int | None:
@@ -161,9 +173,9 @@ def main() -> None:
         dolar = [((agora - timedelta(days=30 - i)).strftime("%d/%m/%Y"), base + 0.08 * ((i * 7) % 11) / 10 + i * 0.004) for i in range(30)]
         selic, ipca = 15.0, 4.5
     else:
-        dolar = serie_bc(DOLAR, 30)
-        selic = serie_bc(SELIC, 1)[-1][1]
-        ipca = serie_bc(IPCA_12M, 1)[-1][1]
+        dolar = serie_bc(DOLAR, 50)[-30:]
+        selic = serie_bc(SELIC, 60)[-1][1]
+        ipca = serie_bc(IPCA_12M, 120)[-1][1]
     SAIDA.parent.mkdir(parents=True, exist_ok=True)
     SAIDA.write_text(montar_svg(dolar, selic, ipca, repos_publicos(), agora), encoding="utf-8")
     print(f"ok: {SAIDA} · dólar {dolar[-1]}")
