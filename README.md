@@ -5,6 +5,8 @@
 **Dados, BI e processos industriais | Power BI · SAP MM · Python · Lean Six Sigma Yellow Belt**  
 📍 Iturama, Minas Gerais · Brasil
 
+<a href="https://jmarcelogomesparreira-ship-it.github.io/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=16191F&background=F5C40000&vCenter=true&width=640&height=40&lines=Painéis+que+falam+a+língua+da+operação;Power+BI+%2B+SAP+MM+%2B+Python;Dados+públicos+atualizados+por+robôs;Do+chão+de+fábrica+à+decisão" alt="Digitando: painéis, SAP, Python e dados públicos" /></a>
+
 [![Portfólio](https://img.shields.io/badge/Portfólio-ver%20os%20projetos%20ao%20vivo-16191f?style=for-the-badge&logo=githubpages&logoColor=f5c400)](https://jmarcelogomesparreira-ship-it.github.io/)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marcelo-jos%C3%A9-gomes-parreira-101b352ab)
@@ -18,6 +20,12 @@
 Atuo na **Usina Coruripe** como Auxiliar Administrativo, com SAP MM (compras, contratos e cadastro de materiais), painéis em Power BI e sistemas internos. Antes passei pela **JBS** (2020–2022), da produção à garantia da qualidade, e pelo campo e pela portaria da própria usina. Por isso meus painéis falam a língua de quem está na operação e de quem decide.
 
 Construo sistemas web e projetos com **dados públicos** em Python, publicados no GitHub Pages e atualizados sozinhos por robôs no GitHub Actions.
+
+### 📡 Painel vivo
+
+O cartão abaixo é redesenhado todo dia por um [script em Python](scripts/painel_vivo.py) que busca o dólar, a Selic e o IPCA na API do Banco Central e roda sozinho no [GitHub Actions](.github/workflows/painel-vivo.yml).
+
+<img src="assets/painel-vivo.svg" width="100%" alt="Painel vivo: dólar PTAX, Selic e IPCA atualizados diariamente" />
 
 ---
 
@@ -109,6 +117,15 @@ O clima de qualquer município num mapa: previsão de 16 dias, histórico desde 
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+---
+
+## 🐍 Minhas contribuições
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jmarcelogomesparreira-ship-it/jmarcelogomesparreira-ship-it/output/cobrinha-escura.svg" />
+  <img width="100%" alt="Cobrinha comendo o gráfico de contribuições" src="https://raw.githubusercontent.com/jmarcelogomesparreira-ship-it/jmarcelogomesparreira-ship-it/output/cobrinha.svg" />
+</picture>
 
 ---
 

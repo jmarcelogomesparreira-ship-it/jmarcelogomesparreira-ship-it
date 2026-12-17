@@ -1,0 +1,33 @@
+name: Painel vivo
+
+on:
+  schedule:
+    - cron: "17 21 * * *"   # todo dia às 18:17 (Brasília), depois da PTAX
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/painel_vivo.py"
+      - ".github/workflows/painel-vivo.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Gerar o painel com dados do Banco Central
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/painel_vivo.py
+      - name: Salvar se mudou
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/painel-vivo.svg
+          git diff --cached --quiet || (git commit -m "Painel vivo: dados de $(TZ=America/Sao_Paulo date +%d/%m/%Y)" && git push)
