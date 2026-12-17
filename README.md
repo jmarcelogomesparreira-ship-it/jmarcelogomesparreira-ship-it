@@ -1,11 +1,11 @@
-<img width="100%" alt="Marcelo J. G. Parreira — dados, processos e indústria" src="banner.jpg" />
+<img width="100%" alt="Marcelo J. G. Parreira — dados, processos e indústria" src="assets/banner-animado.svg" />
 
 # Marcelo J. G. Parreira
 
 **Dados, BI e processos industriais | Power BI · SAP MM · Python · Lean Six Sigma Yellow Belt**  
 📍 Iturama, Minas Gerais · Brasil
 
-<a href="https://jmarcelogomesparreira-ship-it.github.io/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=16191F&background=F5C40000&vCenter=true&width=640&height=40&lines=Painéis+que+falam+a+língua+da+operação;Power+BI+%2B+SAP+MM+%2B+Python;Dados+públicos+atualizados+por+robôs;Do+chão+de+fábrica+à+decisão" alt="Digitando: painéis, SAP, Python e dados públicos" /></a>
+<a href="https://jmarcelogomesparreira-ship-it.github.io/"><img src="assets/digitando.svg" width="560" alt="Digitando: painéis, SAP, Python e dados públicos" /></a>
 
 [![Portfólio](https://img.shields.io/badge/Portfólio-ver%20os%20projetos%20ao%20vivo-16191f?style=for-the-badge&logo=githubpages&logoColor=f5c400)](https://jmarcelogomesparreira-ship-it.github.io/)
 

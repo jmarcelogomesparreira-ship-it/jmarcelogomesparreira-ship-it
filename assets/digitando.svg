@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 72" width="760" height="72">
+  <title>Painéis que falam a língua da operação · Power BI + SAP MM + Python · Dados públicos atualizados por robôs · Do chão de fábrica à decisão</title>
+  <style>
+    text { font-family: 'Fira Code', Consolas, 'DejaVu Sans Mono', monospace; font-weight: 600; fill: #f5c400; }
+    .pisca { animation: pisca .9s steps(1) infinite; }
+    @keyframes pisca { 50% { opacity: 0 } }
+    
+    .f0 { animation: v0 16.0s infinite; opacity: 0 }
+    @keyframes v0 { 0%, 0.000% { opacity: 0 } 0.010% { opacity: 1 } 24.500% { opacity: 1 } 24.510%, 100% { opacity: 0 } }
+    .c0 { animation: m0 16.0s infinite; }
+    @keyframes m0 { 0%, 0.000% { transform: translateX(0); animation-timing-function: steps(38, end) }
+                       11.250%, 100% { transform: translateX(547.2px) } }
+    .f1 { animation: v1 16.0s infinite; opacity: 0 }
+    @keyframes v1 { 0%, 25.000% { opacity: 0 } 25.010% { opacity: 1 } 49.500% { opacity: 1 } 49.510%, 100% { opacity: 0 } }
+    .c1 { animation: m1 16.0s infinite; }
+    @keyframes m1 { 0%, 25.000% { transform: translateX(0); animation-timing-function: steps(26, end) }
+                       36.250%, 100% { transform: translateX(374.4px) } }
+    .f2 { animation: v2 16.0s infinite; opacity: 0 }
+    @keyframes v2 { 0%, 50.000% { opacity: 0 } 50.010% { opacity: 1 } 74.500% { opacity: 1 } 74.510%, 100% { opacity: 0 } }
+    .c2 { animation: m2 16.0s infinite; }
+    @keyframes m2 { 0%, 50.000% { transform: translateX(0); animation-timing-function: steps(36, end) }
+                       61.250%, 100% { transform: translateX(518.4px) } }
+    .f3 { animation: v3 16.0s infinite; opacity: 0 }
+    @keyframes v3 { 0%, 75.000% { opacity: 0 } 75.010% { opacity: 1 } 99.500% { opacity: 1 } 99.510%, 100% { opacity: 0 } }
+    .c3 { animation: m3 16.0s infinite; }
+    @keyframes m3 { 0%, 75.000% { transform: translateX(0); animation-timing-function: steps(28, end) }
+                       86.250%, 100% { transform: translateX(403.2px) } }
+  </style>
+  <rect x="2" y="6" width="756" height="60" rx="12" fill="#16191f" stroke="#f5c400" stroke-opacity=".35"/>
+  <text x="24" y="45" font-size="24" style="fill:#2ecc71">&gt;</text>
+  
+  <g class="f0">
+    <text x="58" y="45" font-size="24" textLength="547.2" lengthAdjust="spacingAndGlyphs">Painéis que falam a língua da operação</text>
+    <g class="c0">
+      <rect x="58" y="14" width="577.2" height="44" fill="#16191f"/>
+      <rect x="60" y="22" width="3" height="30" fill="#f5c400" class="pisca"/>
+    </g>
+  </g>
+  <g class="f1">
+    <text x="58" y="45" font-size="24" textLength="374.4" lengthAdjust="spacingAndGlyphs">Power BI + SAP MM + Python</text>
+    <g class="c1">
+      <rect x="58" y="14" width="404.4" height="44" fill="#16191f"/>
+      <rect x="60" y="22" width="3" height="30" fill="#f5c400" class="pisca"/>
+    </g>
+  </g>
+  <g class="f2">
+    <text x="58" y="45" font-size="24" textLength="518.4" lengthAdjust="spacingAndGlyphs">Dados públicos atualizados por robôs</text>
+    <g class="c2">
+      <rect x="58" y="14" width="548.4" height="44" fill="#16191f"/>
+      <rect x="60" y="22" width="3" height="30" fill="#f5c400" class="pisca"/>
+    </g>
+  </g>
+  <g class="f3">
+    <text x="58" y="45" font-size="24" textLength="403.2" lengthAdjust="spacingAndGlyphs">Do chão de fábrica à decisão</text>
+    <g class="c3">
+      <rect x="58" y="14" width="433.2" height="44" fill="#16191f"/>
+      <rect x="60" y="22" width="3" height="30" fill="#f5c400" class="pisca"/>
+    </g>
+  </g>
+</svg>
