@@ -36,8 +36,8 @@
       <circle cx="28" cy="72" r="5" fill="#2ecc71"/>
       <text x="42" y="76" font-size="13" fill="#ffffff" font-weight="600">ao vivo</text>
       <text x="22" y="112" font-size="11" fill="#9ca3af">atualizado em</text>
-      <text x="22" y="130" font-size="14" fill="#ffffff" font-weight="600">29/12/2026</text>
-      <text x="22" y="147" font-size="12" fill="#9ca3af">22:52 (Brasília)</text>
+      <text x="22" y="130" font-size="14" fill="#ffffff" font-weight="600">30/12/2026</text>
+      <text x="22" y="147" font-size="12" fill="#9ca3af">22:42 (Brasília)</text>
       <text x="22" y="186" font-size="10.5" fill="#9ca3af">Python + GitHub Actions</text>
       <text x="22" y="202" font-size="10.5" fill="#9ca3af">fonte: Banco Central (SGS)</text>
       <text x="22" y="218" font-size="10.5" fill="#9ca3af">38 repositórios públicos</text>
@@ -47,14 +47,14 @@
     <g class="surge d2">
       <rect x="204" y="24" width="400" height="192" rx="10" fill="#ffffff" stroke="#d4d4cf"/>
       <text x="222" y="48" class="rotulo">DÓLAR PTAX · VENDA</text>
-      <text x="222" y="84" class="valor">R$ 5,6797</text>
-      <text x="400" y="84" font-size="14" font-weight="700" fill="#c0392b">▲ 0,19% no dia</text>
-      <text x="586" y="48" class="sub" text-anchor="end">30 pregões · -0,9% no período</text>
-      <polygon points="222.0,180.0 222.0,143.7 234.4,133.6 246.8,128.8 259.2,113.7 271.7,98.0 284.1,119.8 296.5,114.9 308.9,141.4 321.3,180.0 333.7,178.6 346.1,175.1 358.6,170.8 371.0,167.8 383.4,151.2 395.8,155.5 408.2,136.0 420.6,152.7 433.0,143.3 445.4,142.1 457.9,136.8 470.3,133.3 482.7,136.7 495.1,145.0 507.5,153.6 519.9,154.5 532.3,156.9 544.8,158.2 557.2,154.1 569.6,155.8 582.0,153.8 582.0,180.0" fill="url(#area)" class="areaa"/>
-      <polyline points="222.0,143.7 234.4,133.6 246.8,128.8 259.2,113.7 271.7,98.0 284.1,119.8 296.5,114.9 308.9,141.4 321.3,180.0 333.7,178.6 346.1,175.1 358.6,170.8 371.0,167.8 383.4,151.2 395.8,155.5 408.2,136.0 420.6,152.7 433.0,143.3 445.4,142.1 457.9,136.8 470.3,133.3 482.7,136.7 495.1,145.0 507.5,153.6 519.9,154.5 532.3,156.9 544.8,158.2 557.2,154.1 569.6,155.8 582.0,153.8" fill="none" stroke="#16191f" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" class="linha"/>
-      <circle cx="582.0" cy="153.8" r="4.5" fill="#f5c400" stroke="#16191f" stroke-width="1.5" class="surge d5"/>
+      <text x="222" y="84" class="valor">R$ 5,6768</text>
+      <text x="400" y="84" font-size="14" font-weight="700" fill="#1e8449">▼ 0,05% no dia</text>
+      <text x="586" y="48" class="sub" text-anchor="end">30 pregões · -1,9% no período</text>
+      <polygon points="222.0,180.0 222.0,133.6 234.4,128.8 246.8,113.7 259.2,98.0 271.7,119.8 284.1,114.9 296.5,141.4 308.9,180.0 321.3,178.6 333.7,175.1 346.1,170.8 358.6,167.8 371.0,151.2 383.4,155.5 395.8,136.0 408.2,152.7 420.6,143.3 433.0,142.1 445.4,136.8 457.9,133.3 470.3,136.7 482.7,145.0 495.1,153.6 507.5,154.5 519.9,156.9 532.3,158.2 544.8,154.1 557.2,155.8 569.6,153.8 582.0,154.4 582.0,180.0" fill="url(#area)" class="areaa"/>
+      <polyline points="222.0,133.6 234.4,128.8 246.8,113.7 259.2,98.0 271.7,119.8 284.1,114.9 296.5,141.4 308.9,180.0 321.3,178.6 333.7,175.1 346.1,170.8 358.6,167.8 371.0,151.2 383.4,155.5 395.8,136.0 408.2,152.7 420.6,143.3 433.0,142.1 445.4,136.8 457.9,133.3 470.3,136.7 482.7,145.0 495.1,153.6 507.5,154.5 519.9,156.9 532.3,158.2 544.8,154.1 557.2,155.8 569.6,153.8 582.0,154.4" fill="none" stroke="#16191f" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" class="linha"/>
+      <circle cx="582.0" cy="154.4" r="4.5" fill="#f5c400" stroke="#16191f" stroke-width="1.5" class="surge d5"/>
       <text x="222" y="206" class="sub">mín. R$ 5,5430</text>
-      <text x="586" y="206" class="sub" text-anchor="end">máx. R$ 5,9708 · último: 29/12/2026</text>
+      <text x="586" y="206" class="sub" text-anchor="end">máx. R$ 5,9708 · último: 30/12/2026</text>
     </g>
 
     <!-- Selic e IPCA -->
